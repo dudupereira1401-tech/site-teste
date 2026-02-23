@@ -1,0 +1,27 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', sans-serif; }
+
+body { background-color: #fcfaf7; color: #4a4a4a; line-height: 1.6; }
+
+header { 
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 20px 10%; background: #fff;
+}
+.logo { font-size: 1.5rem; font-weight: bold; color: #437a5d; }
+.logo span { color: #8cb369; }
+nav a { text-decoration: none; color: #666; margin-left: 25px; font-size: 0.9rem; }
+
+.hero { 
+    background: #e8f3ed; padding: 80px 10%; text-align: center;
+    border-bottom: 5px solid #d4e8dd;
+}
+.hero h1 { font-size: 2.5rem; color: #2d4f3e; margin-bottom: 15px; }
+.hero p { max-width: 600px; margin: 0 auto; color: #5a7d6a; }
+
+.conteudo { 
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; padding: 60px 10%;
+}
+.card { background: #fff; border-radius: 20px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.03); }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card h3 { padding: 20px 20px 5px; color: #2d4f3e; }
+.card p { padding: 0 20px 25px; font-size: 0.95rem; color: #777; }
